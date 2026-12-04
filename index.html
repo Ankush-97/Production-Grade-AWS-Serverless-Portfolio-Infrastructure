@@ -862,27 +862,48 @@ window.addEventListener('DOMContentLoaded', () => {
 
                 <div class="row" style="display: flex; flex-wrap: wrap; justify-content: center; margin: 0 -15px;">
 
-                    <!-- PROJECT 1: ShopiTry E-Commerce Platform -->
-                    <div class="col-md-4" style="margin-bottom: 30px; display: flex;">
-                        <div class="devops-project-card">
-                            <div class="project-header">
-                                <span class="project-badge glow-purple-badge">Microservices</span>
-                               <a href="https://github.com/Ankush-97/Project-3-E-Commerce-Application-Shopitry.git" target="_blank" class="github-btn">View Code 🐙</a>
-			    </div>
-                            <h3 class="project-title">ShopiTry Platform</h3>
-                            <p class="project-subtitle">Engineered a decoupled 6-service ecosystem reducing backend API latency by 35% using Node.js and MongoDB.</p>
-                            <ul class="project-bullet-points">
-                                <li>Hosted production services on AWS EC2 using PM2, boosting frontend delivery asset speed by 40% via S3 & CloudFront.</li>
-                                <li>Configured NGINX reverse proxy with Let's Encrypt SSL, reducing deployment rollout time by 25%.</li>
-                                <li>Integrated JWT & RBAC policies, blocking 99% of unauthorized endpoints via environment hardening.</li>
-                            </ul>
-                            <div class="project-stack">
-                                <span>AWS</span><span>Docker</span><span>Node.js</span><span>React</span><span>MongoDB</span>
-                            </div>
-                        </div>
-                    </div>
+                 <!-- PROJECT 1: Healthcare ERP Cloud & DevOps Infrastructure -->
+<div class="col-md-4" style="margin-bottom: 30px; display: flex;">
+    <div class="devops-project-card">
+        <div class="project-header">
+            <span class="project-badge glow-purple-badge">CLOUD &amp; CI/CD</span>
+            <span class="github-btn" style="cursor: default;">Enterprise 🔒</span>
+        </div>
+        <h3 class="project-title">Healthcare ERP Platform</h3>
+        <p class="project-subtitle">Automated multi-environment AWS infrastructure and CI/CD pipelines for a pharma ERP system, cutting release time by 75%.</p>
+        <ul class="project-bullet-points">
+            <li>Provisioned VPC, EKS, S3, CloudFront, Route 53, and ALB using modular Terraform scripts with S3 remote state locking.</li>
+            <li>Containerized 3 Spring Boot microservices via multi-stage Dockerfiles, pushed to Amazon ECR, and deployed on EKS with Ingress.</li>
+            <li>Engineered an 8-stage Jenkins pipeline (SonarQube, Trivy scan, Approval Gates) across Dev, Test, UAT, and Prod environments.</li>
+        </ul>
+        <div class="project-stack">
+            <span>AWS EKS</span><span>Terraform</span><span>Jenkins</span><span>Docker</span><span>ECR</span>
+        </div>
+    </div>
+</div>
 
-                    <!-- PROJECT 2: 3-Tier Microservices Application -->
+					<!-- PROJECT 2: LoanTrack 3-Tier Docker & Kubernetes -->
+<div class="col-md-4" style="margin-bottom: 30px; display: flex;">
+    <div class="devops-project-card">
+        <div class="project-header">
+            <span class="project-badge glow-purple-badge">KUBERNETES</span>
+            <a href="https://github.com/Ankush-97/loantrack-devops.git" target="_blank" class="github-btn">View Code 🐙</a>
+        </div>
+        <h3 class="project-title">LoanTrack 3-Tier App</h3>
+        <p class="project-subtitle">Containerized and deployed a 3-tier web application on Docker Compose and Kubernetes (Minikube) with high availability.</p>
+        <ul class="project-bullet-points">
+            <li>Built multi-stage Dockerfiles with non-root users, reducing backend image size to 210 MB and orchestrating services via Docker Compose.</li>
+            <li>Deployed workloads in an isolated Kubernetes namespace using Deployments, ConfigMaps, Secrets, and separate /healthz &amp; /readyz probes.</li>
+            <li>Configured a PostgreSQL StatefulSet with a 1Gi PVC for persistent storage and automated rollout, scaling, and self-healing via Bash scripts.</li>
+        </ul>
+        <div class="project-stack">
+            <span>Kubernetes</span><span>Docker</span><span>FastAPI</span><span>PostgreSQL</span><span>Nginx</span>
+        </div>
+    </div>
+</div>
+
+
+                    <!-- PROJECT 3: 3-Tier Microservices Application -->
                     <div class="col-md-4" style="margin-bottom: 30px; display: flex;">
                         <div class="devops-project-card">
                             <div class="project-header">
@@ -902,7 +923,7 @@ window.addEventListener('DOMContentLoaded', () => {
                         </div>
                     </div>
 
-                    <!-- PROJECT 3: Production-Grade High Availability AWS Architecture -->
+                    <!-- PROJECT 4: Production-Grade High Availability AWS Architecture -->
                     <div class="col-md-4" style="margin-bottom: 30px; display: flex;">
                         <div class="devops-project-card">
                             <div class="project-header">
@@ -921,7 +942,7 @@ window.addEventListener('DOMContentLoaded', () => {
                             </div>
                         </div>
                     </div>
-        <!-- PROJECT 4: AWS Serverless Infrastructure Portfolio Engine -->
+        <!-- PROJECT 5: AWS Serverless Infrastructure Portfolio Engine -->
         <div class="col-md-4" style="margin-bottom: 30px; display: flex;">
             <div class="devops-project-card">
                 <div class="project-header">
